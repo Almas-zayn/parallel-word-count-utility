@@ -130,6 +130,7 @@ int main(int argc, char **argv)
     }
 
     printf("Total words: %ld\n", totalwordCount);
+    pthread_mutex_destroy(&id_mutex);
     close(fd);
     return 0;
 }
